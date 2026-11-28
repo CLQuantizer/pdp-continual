@@ -3733,3 +3733,16 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: diagnose and fix the W11 dispatcher so it accepts the finished parts and resumes.
+
+## 29 Nov 2026
+
+### Verdicts
+1. **W11, a four-layer Own/Wait/See cortex inside the living machine (codex code; dispatcher run by the orchestrator; 6 seeds, reduced scope): bar 1 FAIL, bar 2 PASS.**
+   - On the life's own stream the deep cortex is much better: prequential bits per symbol 2.248 against 2.514 (−0.266; 6 of 6 seeds).
+   - On the pre-registered primary, T_open (clean exams of every live room at checkpoints), it is worse: +0.140 (better on 1 of 6; bar ≤ −0.05 on 5 of 6).
+   - Sleep still finds the night with it: 61% of sleep at night (bar 55%); bank_1 67%.
+   The deep cortex predicts what it is looking at better and knows the world worse. Candidate mechanisms: the upper layers and the mixer adapt to the room just visited and are
+   wrong for rooms not seen for a while; or exams start from a state the upper layers never meet in life. Codex is measuring which.
+
+### Dispatched
+- codex: W11 diagnosis on seed 132 (per-layer exam bits, mixer weights at exams, stale vs recent rooms, the exam's starting state).
