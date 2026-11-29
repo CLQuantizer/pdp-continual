@@ -3746,3 +3746,15 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: W11 diagnosis on seed 132 (per-layer exam bits, mixer weights at exams, stale vs recent rooms, the exam's starting state).
+
+## 30 Nov 2026 (daily cadence restored)
+
+### Findings
+- **W11 diagnosis (codex, seed 132, partial).** The deep cortex's mixer weights sum to well below 1, so its mixture is under-confident. At decision 1,024 the mixture scores
+  1.954 on exams against 1.667 for layer 1 alone and 1.484 for the one-layer cortex; with the weights normalized it scores 1.446. By decision 2,048 the deep cortex leads (0.976
+  against 1.088). The weight sum acts as a learned temperature, fitted to the glance stream and wrong for the exams. Caveat: the local rerun did not reproduce the scored life
+  exactly, and only the first checkpoints were reached, so the six-seed cause is not proven.
+
+### Dispatched
+- codex: **W11b**, the deep cortex with a normalized mixture (scale removed, weights ≥ 0). Bars, seeds 132–137 against W11's bank_1: T_open ≤ −0.05 on 5 of 6; prequential ≤ −0.10
+  on 5 of 6; night sleep ≥ 55%.
