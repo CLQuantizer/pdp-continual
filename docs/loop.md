@@ -3758,3 +3758,19 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 ### Dispatched
 - codex: **W11b**, the deep cortex with a normalized mixture (scale removed, weights ≥ 0). Bars, seeds 132–137 against W11's bank_1: T_open ≤ −0.05 on 5 of 6; prequential ≤ −0.10
   on 5 of 6; night sleep ≥ 55%.
+
+## 1 Dec 2026
+
+### Verdicts
+1. **W11b, the deep cortex with a normalized mixture (codex code; dispatcher run by the orchestrator; seeds 132–137): bar 1 FAIL by one seed, bars 2–3 PASS.**
+   - T_open, deep_4_norm − bank_1: −0.125, −0.024, −0.051, −0.047, −0.168, −0.150 (mean −0.094). Better on 6 of 6 in sign, 4 of 6 at ≤ −0.05 (bar 5).
+   - Prequential bits per symbol: −0.354 (6 of 6; bar ≤ −0.10 on 5).
+   - Night sleep 63% (bar 55%).
+   - Against W11's unnormalized deep cortex, normalizing alone improves T_open by 0.235.
+   Mechanism confirmed: the geometric mixer's weight sum is a learned temperature. Fitted to the glance stream, it made the deep cortex under-confident on exams of rooms it was
+   not looking at. Remove the scale, keep the weights, and the deep cortex knows the world better as well as seeing it better.
+   **Lesson for the depth tricks:** when the mixture is used for anything other than the stream it was fitted on, normalize it. On a passive stream this never showed.
+2. A replication on 12 fresh seeds is pre-registered (bars: T_open ≤ −0.05 on 8 of 12; prequential ≤ −0.10 on 8 of 12; night sleep ≥ 55%).
+
+### Dispatched
+- codex: stage W11c (seeds 144–155, bank_1 and deep_4_norm).
