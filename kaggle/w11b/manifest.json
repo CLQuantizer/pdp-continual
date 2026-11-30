@@ -1,0 +1,626 @@
+[
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s132-p1.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p1",
+    "output": "deep_4_norm-s132-p2.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p2",
+    "output": "deep_4_norm-s132-p3.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p3",
+    "output": "deep_4_norm-s132-p4.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p4",
+    "output": "deep_4_norm-s132-p5.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p5",
+    "output": "deep_4_norm-s132-p6.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p6",
+    "output": "deep_4_norm-s132-p7.json"
+  },
+  {
+    "seed": 132,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s132-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s132-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s132-p7",
+    "output": "deep_4_norm-s132-p8.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s133-p1.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p1",
+    "output": "deep_4_norm-s133-p2.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p2",
+    "output": "deep_4_norm-s133-p3.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p3",
+    "output": "deep_4_norm-s133-p4.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p4",
+    "output": "deep_4_norm-s133-p5.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p5",
+    "output": "deep_4_norm-s133-p6.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p6",
+    "output": "deep_4_norm-s133-p7.json"
+  },
+  {
+    "seed": 133,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s133-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s133-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s133-p7",
+    "output": "deep_4_norm-s133-p8.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s134-p1.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p1",
+    "output": "deep_4_norm-s134-p2.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p2",
+    "output": "deep_4_norm-s134-p3.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p3",
+    "output": "deep_4_norm-s134-p4.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p4",
+    "output": "deep_4_norm-s134-p5.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p5",
+    "output": "deep_4_norm-s134-p6.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p6",
+    "output": "deep_4_norm-s134-p7.json"
+  },
+  {
+    "seed": 134,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s134-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s134-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s134-p7",
+    "output": "deep_4_norm-s134-p8.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s135-p1.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p1",
+    "output": "deep_4_norm-s135-p2.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p2",
+    "output": "deep_4_norm-s135-p3.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p3",
+    "output": "deep_4_norm-s135-p4.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p4",
+    "output": "deep_4_norm-s135-p5.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p5",
+    "output": "deep_4_norm-s135-p6.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p6",
+    "output": "deep_4_norm-s135-p7.json"
+  },
+  {
+    "seed": 135,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s135-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s135-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s135-p7",
+    "output": "deep_4_norm-s135-p8.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s136-p1.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p1",
+    "output": "deep_4_norm-s136-p2.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p2",
+    "output": "deep_4_norm-s136-p3.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p3",
+    "output": "deep_4_norm-s136-p4.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p4",
+    "output": "deep_4_norm-s136-p5.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p5",
+    "output": "deep_4_norm-s136-p6.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p6",
+    "output": "deep_4_norm-s136-p7.json"
+  },
+  {
+    "seed": 136,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s136-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s136-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s136-p7",
+    "output": "deep_4_norm-s136-p8.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 1,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p1",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "deep_4_norm-s137-p1.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 2,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p2",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p1",
+    "output": "deep_4_norm-s137-p2.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 3,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p3",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p2",
+    "output": "deep_4_norm-s137-p3.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 4,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p4",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p3",
+    "output": "deep_4_norm-s137-p4.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 5,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p5",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p4",
+    "output": "deep_4_norm-s137-p5.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 6,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p6",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p5",
+    "output": "deep_4_norm-s137-p6.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 7,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p7",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p6",
+    "output": "deep_4_norm-s137-p7.json"
+  },
+  {
+    "seed": 137,
+    "cortex": "deep_4_norm",
+    "part": 8,
+    "parts": 8,
+    "folder": "deep-4-norm-s137-p8",
+    "kernel_id": "ezzzzzx/w11b-deep-4-norm-s137-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w11b-deep-4-norm-s137-p7",
+    "output": "deep_4_norm-s137-p8.json"
+  }
+]
