@@ -3774,3 +3774,17 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: stage W11c (seeds 144–155, bank_1 and deep_4_norm).
+
+## 2 Dec 2026
+
+### Verdicts
+1. **W11c, replication of the normalized deep cortex on 12 fresh seeds (codex code; dispatcher run by the orchestrator): bar 1 FAIL, bars 2–3 PASS.**
+   - T_open, deep_4_norm − bank_1: mean −0.037; 6 of 12 at ≤ −0.05 (bar 8); 9 of 12 better in sign; seeds 144, 149 and 151 worse (+0.055, +0.010, +0.131).
+   - Prequential bits per symbol: −0.448 on the mean, 12 of 12 at ≤ −0.10 (bar 8).
+   - Night sleep 64% (bar 55%).
+   **Settled:** in the living machine, the deep local cortex predicts what it lives through far better, on 18 of 18 seeds across W11b and W11c, and sleep is unaffected.
+   **Not settled:** whether it knows the world better. Its exam advantage on rooms it is not looking at is small and unreliable. W11b's −0.094 on six seeds did not replicate
+   at that size.
+
+### Dispatched
+- codex: analysis of the W11b/W11c outputs. Does the exam gap depend on when in life, how stale the room is, newborn rooms, or the upper layers' mixer weights?
