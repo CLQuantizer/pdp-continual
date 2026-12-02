@@ -343,3 +343,4 @@ Byte-level channels, one per source, built and run on Kaggle compute after M4 is
 
 ## Status, 2 Dec 2026
 - **The living machine with a deep cortex (W11, W11b, W11c).** A four-layer Own/Wait/See cortex with a normalized mixture predicts its own life much better than the one-layer cortex (−0.35 to −0.45 bits per symbol, 18 of 18 seeds), and clockless sleep still finds the night with it. Its knowledge of rooms it is not looking at (T_open exams) is only slightly better (−0.037 mean on 12 fresh seeds, not reliable). Seeing better is settled; knowing the world better is not. Normalize any geometric mixture used off its own stream.
+- 3 Dec: the deep cortex's exam advantage is on newborn and unseen rooms (−0.22, −0.43) and fades to zero on old rooms. It learns faster and generalizes better; it is the default cortex from now on.

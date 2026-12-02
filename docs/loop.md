@@ -3788,3 +3788,20 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: analysis of the W11b/W11c outputs. Does the exam gap depend on when in life, how stale the room is, newborn rooms, or the upper layers' mixer weights?
+
+## 3 Dec 2026
+
+### Findings
+- **Where the deep cortex's exam advantage goes (codex analysis of W11b and W11c, 18 seeds, 2,070 matched room checkpoints).** It is concentrated on **newborn rooms** (−0.223
+  bits against −0.004 for older rooms) and on **rooms neither cortex has yet observed** (−0.434), and it fades over the life (−0.116 at early checkpoints, +0.004 late). No
+  penalty for rooms not visited recently. A higher mixer weight on the fourth layer goes with better exams (r = −0.56), but no correlation survives correction for multiple tests.
+  Reading: the deep cortex learns a new room faster and guesses an unseen one better (a better prior), but on rooms both have known for long it ends level. It learns faster;
+  it does not end up knowing more.
+
+### Direction
+- The deep cortex (Own, Wait, See, normalized mixture) becomes the living machine's default cortex: it predicts the life better on 18 of 18 seeds, learns new rooms faster,
+  and leaves sleep intact.
+- Before asking it to know old rooms better, check that there is anything left to know: the exam's floor for each room kind.
+
+### Dispatched
+- codex: the exam floor per room kind, and both cortices' excess over it on old and newborn rooms late in life.
