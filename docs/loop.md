@@ -3805,3 +3805,14 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: the exam floor per room kind, and both cortices' excess over it on old and newborn rooms late in life.
+
+## 4 Dec 2026
+
+### Findings
+- **Headroom (codex).** Late in life, on rooms alive for at least 512 decisions, both cortices are far above the exam floor (each rule's own entropy): 0.643 bits/symbol for the one-layer
+  cortex, 0.680 for the deep one. On newborn rooms 1.78 and 1.74. There is a lot left to know, and depth does not get it. The fading exam advantage is not a ceiling.
+- Reading: the bottleneck for knowing the world is no longer how deep the cortex is, but how it holds 18 rooms in one set of weights: learning one room overwrites another.
+
+### Dispatched
+- codex: **W12**. Measure forgetting between visits directly, and test a room-keyed low-rank readout adapter on every layer (rank 8, starts at zero, learns only in its room, reset
+  when its room dies). Precondition: forgetting ≥ 0.10 bits/symbol on old rooms. Bars: keyed forgets ≥ 0.05 less on 8 of 12; T_open ≤ −0.05 on 8 of 12.
