@@ -1,33 +1,50 @@
-| Arm | Parts per life | Maximum decisions per part | Bound minutes (1.5× margin) |
+W12 speed audit, seed 156; no scored lives launched.
+
+Cause: scoring repeated room discovery, masks and Python/module dispatch on every symbol and layer. The conservative part bound amplified the mixed-room store and exam costs. Routing now happens once per batch; single-room probes use their slot directly; mixed-room work runs in TorchScript with unchanged per-room GEMM shapes. Frozen-zero adapters are skipped; optimizers persist.
+
+| 128-decision profile (two local workers) | Baseline seconds | Unfixed keyed seconds |
+|---|---:|---:|
+| Wall | 864.221 | 950.100 |
+| Learning | 629.862 | 612.517 |
+| Scoring | 224.251 | 309.332 |
+| Forgetting exams | 0.000 | 0.000 |
+
+Both prefixes have 128 glances, zero replay and zero forgetting/T_open exams. The keyed profile made 67,584 unique calls (12.708 s), spent 30.555 s in the routing closure itself and 25.372 s in adapter forward calls (nested cumulative times are not additive). The birth-triggered store rescore took 4.387 s. Late/full-store, replay and exam costs are covered by the separate operation measurements.
+
+| Serial unprofiled first 128 decisions | Seconds/decision | CPU seconds |
+|---|---:|---:|
+| deep_norm | 4.009326 | 349.495 |
+| deep_norm_keyed | 2.818829 | 322.653 |
+
+Keyed/baseline wall cost: 0.703068; CPU cost: 0.923197; target ≤1.3. Host load varied between the serial runs; these measurements do not establish an inherent speedup.
+
+First 256 decisions: every glance bit hash, bit sum, room choice, input and sleep decision equals the hash-bound unfixed reference. Fresh first-128 state comparison includes all learner/adapter parameters, optimizer state, stores and RNGs. The archived learning/controller AST matches the unfixed source. Fresh frozen-zero, replay locality, all-slot reset and split-resume checks passed. Checkpoint paths for this audit are under /tmp; originals are preserved.
+
+| Operation timing, seconds | Baseline | Fixed keyed | Ratio |
 |---|---:|---:|---:|
-| deep_norm | 16 | 256 | 57.963982 |
-| deep_norm_keyed | 55 | 75 | 59.611856 |
+| Learn 64 symbols | 2.285609 | 2.432403 | 1.064225 |
+| Score one glance | 0.302235 | 0.393679 | 1.302561 |
+| Score one room reservoir | 0.847310 | 0.717048 | 0.846264 |
+| Rescore full store | 4.983961 | 5.167164 | 1.036759 |
+| T_open (2048 symbols) | 20.207061 | 34.349024 | 1.699853 |
+| Forgetting probe (256 symbols) | 1.421019 | 1.517443 | 1.067855 |
+| Conservative per-decision cost | 7.308506 | 7.639935 | 1.045348 |
 
-568 private CPU parts total (was 948); 16 lives, seeds 156–163, both arms. No scored lives launched.
+Conservative per-decision ratio: 1.045348. Replay costs one learn plus one full-store rescore. Original stage full-store timings were 4.890/20.213 s and T_open 29.538/142.752 s (baseline/keyed). The old mixed-channel room fixture was pessimistic, but full-store cost dominated the old maximum.
 
-Forgetting probes use the first 256 symbols of the original 2048-symbol clean room continuation, preserving native-room generation order. Eligibility and visit frequency are unchanged. T_open checkpoints remain exactly as W11b.
+| Arm | Parts/life | Max decisions/part | Bound minutes (1.5×) |
+|---|---:|---:|---:|
+| deep_norm | 15 | 274 | 57.115598 |
+| deep_norm_keyed | 16 | 256 | 56.499956 |
 
-Precondition: baseline mean old-room forgetting ≥0.10. Bars: keyed − baseline forgetting ≤−0.05 on ≥6 of 8; keyed − baseline T_open ≤−0.05 on ≥6 of 8. No verdict assigned.
-
-| Check | Result |
-|---|---|
-| Frozen-zero equality | Fresh first 8 decisions exact; original 512-decision evidence preserved under original hashes |
-| Adapter locality | Fresh 8 decisions plus explicit replay; no unrelated changes; original 512-decision checksum evidence retained |
-| Birth reset | All 19 slots: A=0, B=initial, Adam state empty, effective readout exactly zero; original four natural births retained |
-| Logging on/off | Both arms exact over decisions 640–648; separate natural visit closes at 577 in a seven-decision continuation, producing one 256-symbol exam per arm |
-| Forgetting endpoints | Finite on isolated copies, exact first-256 prefix, no physical-state effect; synthetic pairs never enter scored logs |
-| Exact resume | Both arms exact over 640–648, split at 644, including pending buffers and RNGs |
-| Offline regressions | Six passed; Kaggle calls mocked, no credentials loaded |
-| Stage | 568 folders and 33 code hashes checked; obsolete folders removed; scripts compiled |
-
-Original long smoke was not repeated. Its evidence and source remain in pre-amendment-smoke.json, pre-amendment-source.py and pre-amendment-SMOKE.md. AST checks confirm the learning, controller, adapters and T_open code are unchanged. Only test copies of old smoke checkpoints are migrated; originals retain their hashes.
-
-Fresh short smoke plus timing took 528.8 seconds; the additional natural-visit check is recorded separately in amend-natural.log. Measurements are retained in smoke.json. The newly measured keyed operations were slower than in the original smoke; the stage uses the new measured bounds. Each includes 30 seconds startup and the required 1.5× margin.
-
-results.json: 1,646 bytes, pending results only; no per-glance arrays. Dispatcher cap remains five. No network, no commit.
+248 private CPU parts total; 16 lives, seeds 156–163. Forgetting exams remain 256 symbols; T_open remains 2048 symbols. All bounds include 30 seconds startup. The room fixture uses a single channel; mixed-room store/exam bounds remain conservative.
 
 Launch from /root/pdp; dispatcher loads .env itself:
 
 ```sh
 setsid .venv/bin/python -u kaggle/w12/dispatch.py > results/w12/dispatch.log 2>&1 < /dev/null &
 ```
+
+Raw profile, cost and source evidence: speed-*.json, smoke.json, pre-speed-source.py. No network, no commit.
+
+Offline verification: six regressions passed; 248 folders and 33 source hashes checked. results.json is 1,646 bytes; scored lives = 0.

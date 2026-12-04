@@ -110,12 +110,13 @@ def timing():
             obj=w.BASE_DEEP() if arm=='deep_norm' else w.KeyedCortex()
         tok=np.arange(64)%len(w.m7.ALPHA)
         start=time.perf_counter();obj.learn_glance(tok,0,-1);learn=time.perf_counter()-start
-        def rate(batch,length):
+        def rate(batch,length,one_room=False):
             x=torch.arange(batch*length).reshape(batch,length)%len(w.m7.ALPHA)
             tick=time.perf_counter()
-            obj.score_sequences(x,torch.full((batch,),-1),torch.arange(batch)%19)
+            channels=torch.zeros(batch,dtype=torch.long) if one_room else torch.arange(batch)%19
+            obj.score_sequences(x,torch.full((batch,),-1),channels)
             return time.perf_counter()-tick
-        one,room,store,exams,visit=rate(1,64),rate(w.m7.R,64),rate(18*w.m7.R,64),rate(18,2048),rate(1,w.FORGETTING_SYMBOLS)
+        one,room,store,exams,visit=rate(1,64),rate(w.m7.R,64,one_room=True),rate(18*w.m7.R,64),rate(18,2048),rate(1,w.FORGETTING_SYMBOLS)
         per=learn+max(3*room+one,store)+store/128
         for count in range(1,65):
             size=math.ceil(4096/count)

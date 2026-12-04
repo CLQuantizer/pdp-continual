@@ -27,6 +27,7 @@ import time
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
+from typing import List
 import numpy as np
 import torch
 from torch import nn
@@ -49,6 +50,19 @@ BASE_DEEP = w.DeepCortex
 RANK = 8
 FORGETTING_SYMBOLS = 256
 PART_MARGIN = 1.5
+
+
+@torch.jit.script
+def grouped_adapter(h: torch.Tensor, indices: List[torch.Tensor],
+                    bs: List[torch.Tensor], aa: List[torch.Tensor], width: int):
+    # Keep each room's original GEMM shape and operation order (including
+    # singleton GEMV). A batched GEMM changes rounding on singleton rooms.
+    z = torch.cat((h.real, h.imag), -1)
+    extra = torch.zeros((h.size(0), width), dtype=z.dtype, device=z.device)
+    for i in range(len(indices)):
+        idx = indices[i]
+        extra.index_copy_(0, idx, (z.index_select(0, idx) @ bs[i]) @ aa[i])
+    return extra
 
 
 def source_hashes():
@@ -82,6 +96,10 @@ class KeyedCortex(BASE_DEEP):
         self.adapters = [[Adapter(k,c) for c in range(w4.N_CH)] for k in range(self.depth)]
         self.channel_to_slot = list(range(w4.N_CH))
         self.frozen = frozen
+        if frozen:
+            for layer in self.adapters:
+                for adapter in layer:
+                    adapter.requires_grad_(False)
         self.audit = audit
         self.adapter_audit = []
 
@@ -96,20 +114,27 @@ class KeyedCortex(BASE_DEEP):
 
     @contextlib.contextmanager
     def readout(self, channels):
+        if self.frozen:
+            yield
+            return
+        # Routing is constant throughout a scoring sequence, not per symbol.
+        if not isinstance(channels, int):
+            groups = [(self.channel_to_slot[c], torch.where(channels == c)[0])
+                      for c in torch.unique(channels).tolist()]
         with contextlib.ExitStack() as stack:
             for bank, layer in zip(self.layers,self.adapters):
                 original = bank.model.logits_from
-                def logits(h, original=original, layer=layer):
-                    base = original(h)
-                    if isinstance(channels,int):
-                        return base + layer[self.channel_to_slot[channels]](h)
-                    # Evaluate the same matrix multiplication for all rows of a
-                    # slot; scoring never touches state or optimizer clocks.
-                    extra = torch.zeros_like(base)
-                    for c in torch.unique(channels).tolist():
-                        mask = channels == c
-                        extra[mask] = layer[self.channel_to_slot[c]](h[mask])
-                    return base + extra
+                if isinstance(channels, int) or len(groups) == 1:
+                    slot = self.channel_to_slot[channels] if isinstance(channels, int) else groups[0][0]
+                    adapter = layer[slot]
+                    def logits(h, original=original, adapter=adapter):
+                        return original(h) + adapter(h)
+                else:
+                    indices = [idx for _, idx in groups]
+                    bs = [layer[slot].B.T for slot, _ in groups]
+                    aa = [layer[slot].A.T for slot, _ in groups]
+                    def logits(h, original=original, indices=indices, bs=bs, aa=aa):
+                        return original(h) + grouped_adapter(h, indices, bs, aa, len(m7.ALPHA))
                 stack.enter_context(patch.object(bank.model,'logits_from',logits))
             yield
 
