@@ -40,13 +40,15 @@ eyelid_checksum, eyelid_glance = w.eyelid_checksum, w.eyelid_glance
 random_sleep_mask, night, dump = w.random_sleep_mask, w.night, w.dump
 weights = norm.raw_weights
 ROOT = Path(__file__).resolve().parent
-SEEDS = tuple(range(156,168))
+SEEDS = tuple(range(156,164))
 CORTICES = ('deep_norm','deep_norm_keyed')
 L_SCORE, PERIOD = 4096, 128
 DATASET = 'ezzzzzx/pdp-code-w12'
 CODE_FILES = tuple(dict.fromkeys(('w12_room_keyed.py','w11_headroom.py') + norm.CODE_FILES))
 BASE_DEEP = w.DeepCortex
 RANK = 8
+FORGETTING_SYMBOLS = 256
+PART_MARGIN = 1.5
 
 
 def source_hashes():
@@ -204,8 +206,9 @@ class TrackedLife(w.TrackedLife):
             symbols = wc.continuation_slot(s,2048)
             if s == slot:
                 break
+        symbols = symbols[:FORGETTING_SYMBOLS]
         row = dict(slot=slot,born=born,kind=wc.kind[slot],start_t=visit['start'],end_t=t,
-                   age=t-born,end_bits=self.exam_bits(symbols,slot),exam_symbols=2048,
+                   age=t-born,end_bits=self.exam_bits(symbols,slot),exam_symbols=FORGETTING_SYMBOLS,
                    exam_sha256=hashlib.sha256(symbols.tobytes()).hexdigest(),
                    before_next_t=None,before_next_bits=None,other_room_decisions=None,
                    gap_decisions=None,forgetting_bps=None)
@@ -663,7 +666,7 @@ def smoke(out):
                 start=time.perf_counter()
                 obj.score_sequences(x,torch.full((batch,),-1),torch.arange(batch)%19)
                 return time.perf_counter()-start
-            one,room,store,exams,visit=rate(1,64),rate(m7.R,64),rate(18*m7.R,64),rate(18,2048),rate(1,2048)
+            one,room,store,exams,visit=rate(1,64),rate(m7.R,64),rate(18*m7.R,64),rate(18,2048),rate(1,FORGETTING_SYMBOLS)
             # A plan supplies eight stay decisions; each sleep chunk consumes
             # eight decisions. Thus plan/sleep closures contribute at most one
             # visit per four decisions, plus boundary/birth closures. Each visit
@@ -674,16 +677,16 @@ def smoke(out):
                 size=math.ceil(4096/count)
                 cp=min(8,math.ceil(size/512)+1)
                 visit_exams=4*math.ceil(size/8)+2*math.ceil(size/128)+10
-                bound=30+2*(size*per+visit_exams*visit+cp*exams)
+                bound=30+PART_MARGIN*(size*per+visit_exams*visit+cp*exams)
                 if bound<=3600:
                     parts[arm]=count;bounds[arm]=bound;break
             else:raise RuntimeError('cannot bound part below 60 minutes')
-            estimates[arm]=30+2*(4096*per+(4*math.ceil(4096/8)+2*32+10)*visit+8*exams)
+            estimates[arm]=30+PART_MARGIN*(4096*per+(4*math.ceil(4096/8)+2*32+10)*visit+8*exams)
             timings[arm]=dict(learn_s=learn,one_s=one,room_s=room,full_store_s=store,
                                checkpoint_s=exams,visit_exam_s=visit,per_decision_s=per,
                                part_extra_exam_bound=visit_exams)
         payload['estimate']=dict(parts=parts,segment_wall_s=bounds,kernel_wall_s=estimates,
-                                  timing=timings,limit_s=3600,margin=2,startup_s=30)
+                                  timing=timings,limit_s=3600,margin=PART_MARGIN,startup_s=30)
         record('part_wall_bound',**payload['estimate'])
         payload['ok']=True
     except BaseException as exc:
@@ -727,6 +730,7 @@ def stage(payload):
         shutil.copy2(ROOT / name, code / name)
     dump(code / 'dataset-metadata.json', dict(title='pdp code w12', id=DATASET, licenses=[{'name':'other'}]))
     dump(base / 'code-sha256.json', source_hashes())
+    old_manifest = json.loads((base/'manifest.json').read_text()) if (base/'manifest.json').exists() else []
     manifest = []
     for seed in SEEDS:
         for cortex in CORTICES:
@@ -767,6 +771,12 @@ if __name__ == '__main__':
                     folder=folder.name, kernel_id=kid, arms=['pressure_retina'],
                     depends_on=previous, output=f'{cortex}-s{seed}-p{part}.json'))
                 previous = kid
+    keep = {job['folder'] for job in manifest}
+    for job in old_manifest:
+        if job['folder'] not in keep:
+            folder = base / job['folder']
+            assert folder.parent == base and folder.name.startswith(('deep-norm-s','deep-norm-keyed-s'))
+            if folder.exists(): shutil.rmtree(folder)
     dump(base / 'manifest.json', manifest)
     print(f'STAGED {len(manifest)} private CPU kernels', flush=True)
 

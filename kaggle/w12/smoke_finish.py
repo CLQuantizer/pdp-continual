@@ -115,21 +115,21 @@ def timing():
             tick=time.perf_counter()
             obj.score_sequences(x,torch.full((batch,),-1),torch.arange(batch)%19)
             return time.perf_counter()-tick
-        one,room,store,exams,visit=rate(1,64),rate(w.m7.R,64),rate(18*w.m7.R,64),rate(18,2048),rate(1,2048)
+        one,room,store,exams,visit=rate(1,64),rate(w.m7.R,64),rate(18*w.m7.R,64),rate(18,2048),rate(1,w.FORGETTING_SYMBOLS)
         per=learn+max(3*room+one,store)+store/128
         for count in range(1,65):
             size=math.ceil(4096/count)
             cp=min(8,math.ceil(size/512)+1)
             visit_exams=4*math.ceil(size/8)+2*math.ceil(size/128)+10
-            bound=30+2*(size*per+visit_exams*visit+cp*exams)
+            bound=30+w.PART_MARGIN*(size*per+visit_exams*visit+cp*exams)
             if bound<=3600:
                 parts[arm]=count;bounds[arm]=bound;break
         else:raise RuntimeError('cannot bound part below 60 minutes')
-        estimates[arm]=30+2*(4096*per+(4*math.ceil(4096/8)+2*32+10)*visit+8*exams)
+        estimates[arm]=30+w.PART_MARGIN*(4096*per+(4*math.ceil(4096/8)+2*32+10)*visit+8*exams)
         timings[arm]=dict(learn_s=learn,one_s=one,room_s=room,full_store_s=store,
             checkpoint_s=exams,visit_exam_s=visit,per_decision_s=per,part_extra_exam_bound=visit_exams)
     return dict(parts=parts,segment_wall_s=bounds,kernel_wall_s=estimates,timing=timings,
-                limit_s=3600,margin=2,startup_s=30)
+                limit_s=3600,margin=w.PART_MARGIN,startup_s=30)
 
 
 def ensure_initial_phase():

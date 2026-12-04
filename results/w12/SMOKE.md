@@ -1,40 +1,32 @@
-| Check | Measured result |
+| Arm | Parts per life | Maximum decisions per part | Bound minutes (1.5× margin) |
+|---|---:|---:|---:|
+| deep_norm | 16 | 256 | 57.963982 |
+| deep_norm_keyed | 55 | 75 | 59.611856 |
+
+568 private CPU parts total (was 948); 16 lives, seeds 156–163, both arms. No scored lives launched.
+
+Forgetting probes use the first 256 symbols of the original 2048-symbol clean room continuation, preserving native-room generation order. Eligibility and visit frequency are unchanged. T_open checkpoints remain exactly as W11b.
+
+Precondition: baseline mean old-room forgetting ≥0.10. Bars: keyed − baseline forgetting ≤−0.05 on ≥6 of 8; keyed − baseline T_open ≤−0.05 on ≥6 of 8. No verdict assigned.
+
+| Check | Result |
 |---|---|
-| W11b reference vs deep_norm, seed 156, first 512 decisions | Exact shared parameters, Adam, RNGs, traces, actions, sleeps and logs |
-| Frozen-zero keyed vs deep_norm, first 512 decisions | 512 glances; maximum bits difference 0 |
-| Adapter locality | 385 awake + 127 replay updates; 0 unrelated changes; physical-slot mapping and birth boundaries checked |
-| Birth reset | 4 natural births; all 19 slots separately checked: A=0, B=initial, Adam state empty, effective readout exactly zero |
-| Logging on/off, both arms, decisions 512–640 | Exact physical state, predictions, actions, stores, optimizers and RNGs |
-| Resume, both arms, split 571 → 640 | Exact physical state and all pending exam buffers; initial B buffers checked |
-| Before-next hook on isolated saved copies, both arms | Finite; no learning; exact across the two resume paths |
-| Offline regressions | 6 passed, all Kaggle operations mocked |
-| Staged entrypoints / code hashes | 948 / 33 checked |
+| Frozen-zero equality | Fresh first 8 decisions exact; original 512-decision evidence preserved under original hashes |
+| Adapter locality | Fresh 8 decisions plus explicit replay; no unrelated changes; original 512-decision checksum evidence retained |
+| Birth reset | All 19 slots: A=0, B=initial, Adam state empty, effective readout exactly zero; original four natural births retained |
+| Logging on/off | Both arms exact over decisions 640–648; separate natural visit closes at 577 in a seven-decision continuation, producing one 256-symbol exam per arm |
+| Forgetting endpoints | Finite on isolated copies, exact first-256 prefix, no physical-state effect; synthetic pairs never enter scored logs |
+| Exact resume | Both arms exact over 640–648, split at 644, including pending buffers and RNGs |
+| Offline regressions | Six passed; Kaggle calls mocked, no credentials loaded |
+| Stage | 568 folders and 33 code hashes checked; obsolete folders removed; scripts compiled |
 
-| Arm | Parts per life | Decisions per part, at most | Bound seconds | Bound minutes |
-|---|---:|---:|---:|---:|
-| deep_norm | 35 | 118 | 3470.204328 | 57.836739 |
-| deep_norm_keyed | 44 | 94 | 3571.761128 | 59.529352 |
+Original long smoke was not repeated. Its evidence and source remain in pre-amendment-smoke.json, pre-amendment-source.py and pre-amendment-SMOKE.md. AST checks confirm the learning, controller, adapters and T_open code are unchanged. Only test copies of old smoke checkpoints are migrated; originals retain their hashes.
 
-Bounds use measured learning, room/store rescoring, 2048-symbol visit exams and all-room checkpoints, a twofold margin and 30 seconds startup. Kernels use one CPU worker; dispatcher cap is 5.
+Fresh short smoke plus timing took 528.8 seconds; the additional natural-visit check is recorded separately in amend-natural.log. Measurements are retained in smoke.json. The newly measured keyed operations were slower than in the original smoke; the stage uses the new measured bounds. Each includes 30 seconds startup and the required 1.5× margin.
 
-| First 512-decision run | Measured wall seconds |
-|---|---:|
-| w11b | 2803.222951 |
-| baseline512 | 2795.197325 |
-| frozen512 | 3449.019093 |
-| keyed512 | 3542.166065 |
+results.json: 1,646 bytes, pending results only; no per-glance arrays. Dispatcher cap remains five. No network, no commit.
 
-Successful smoke elapsed time: 9553.0 seconds (2.654 hours), including continuation pauses; this exceeded the approximate two-hour target. Timing basis is recorded in smoke.json.
-
-The real short-window baseline log has 5 old-room visits and 0 completed return pairs; keyed has 6 visits and 1 completed pair. Unreturned visits retain null before-next fields. The finite before-next-hook tests use isolated copies and are never inserted into real logs or the registered forgetting statistic.
-
-The 512-decision phase was followed by a bounded continuation. Its first attempt had a wall-field bookkeeping error, fixed by reading completed phase receipts. Experiment source bytes stayed identical throughout. Executed continuation source is saved as smoke-finish-source.py and hash-bound in smoke.json. The canonical runner also passed its fresh-output initial gate against the four genuine hash-bound caches.
-
-Forgetting probes use the same fixed clean 2048-symbol room continuation at both endpoints, reset recurrent state, no learning; its generation follows T_open’s native-then-newborn order. Other-room decisions count awake room stays; gap_decisions also includes travel and sleep. Visits are awake stay segments closed by sleep, travel, eight-stay plan end, death or life end.
-
-Scored lives launched: 0 of 24. Registered bars and seeds 156–167 are unchanged. No commit.
-
-Launch from the repository root:
+Launch from /root/pdp; dispatcher loads .env itself:
 
 ```sh
 setsid .venv/bin/python -u kaggle/w12/dispatch.py > results/w12/dispatch.log 2>&1 < /dev/null &

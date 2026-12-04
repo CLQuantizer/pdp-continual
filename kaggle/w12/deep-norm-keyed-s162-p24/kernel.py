@@ -17,4 +17,4 @@ if __name__ == '__main__':
     sys.path.insert(0, code)
     os.environ['PYTHONPATH'] = code
     import w12_room_keyed as w11
-    w11.kernel_main(162, 'deep_norm_keyed', 24, 44, 'ezzzzzx/w12-deep-norm-keyed-s162-p24')
+    w11.kernel_main(162, 'deep_norm_keyed', 24, 55, 'ezzzzzx/w12-deep-norm-keyed-s162-p24')

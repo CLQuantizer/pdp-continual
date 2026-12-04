@@ -340,6 +340,7 @@ def check_layout(manifest, hashes, seeds=SEEDS, cortices=CORTICES):
             prev = j['kernel_id']
     assert smoke['ok']
     assert smoke['estimate']['limit_s']==3600
+    assert smoke['estimate']['margin']==1.5
     assert all(0 < b <= 3600 for b in smoke['estimate']['segment_wall_s'].values())
     expected_files = set(hashes) | {'dataset-metadata.json'}
     if {p.name for p in (BASE / 'code').iterdir()} != expected_files:

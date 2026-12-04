@@ -71,8 +71,8 @@ def run(d):
             for s in d.SEEDS:
                 for c in d.CORTICES:
                     keyed=c=='deep_norm_keyed';i=s-156
-                    f=.14-(.06 if i<8 else .04) if keyed else .14
-                    rows[s,c]=dict(seed=s,cortex=c,T_open=1.-(.06 if i<8 else .04) if keyed else 1.,
+                    f=.14-(.06 if i<6 else .04) if keyed else .14
+                    rows[s,c]=dict(seed=s,cortex=c,T_open=1.-(.06 if i<6 else .04) if keyed else 1.,
                         night_sleep_share=.6,sleep_decisions=100,night_sleep_decisions=60,
                         preq_bits=100.,preq_symbols=50,preq_bps=2.,checkpoints=[],
                         visits=[dict(forgetting_bps=f)],forgetting_exam_wall_s=1.,
@@ -87,9 +87,9 @@ def run(d):
                 for j in manifest:
                     dest=out/j['folder'];dest.mkdir();(dest/j['output']).write_text('{}')
                 data=d.summary.summarize(out)
-                self.assertEqual(data['scored_lives'],24)
+                self.assertEqual(data['scored_lives'],16)
                 self.assertFalse(data['bars']['void'])
-                for field in ('forgetting','T_open'):self.assertEqual(data['bars'][field]['count'],8)
+                for field in ('forgetting','T_open'):self.assertEqual(data['bars'][field]['count'],6)
                 text=(out/'results.json').read_text();self.assertNotIn('glance_log',text);self.assertNotIn('input_rooms',text)
                 for row in rows.values():row['visits'][0]['forgetting_bps']-=.1
                 self.assertTrue(d.summary.summarize(out)['bars']['void'])

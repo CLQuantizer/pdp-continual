@@ -1,63 +1,51 @@
-W12 staging and launch
+W12 staging — 4 Dec cost amendment
 
-Run from /root/pdp. No network was used to implement or smoke-test this staging.
-The orchestrator launches the scored lives; the dispatcher reads .env itself.
+Seeds 156–163, both arms: 16 lives. Forgetting probes score the first 256
+symbols of the existing 2048-symbol room exam, on old rooms only. Native-room
+RNG generation order is preserved by generating the original continuation
+before slicing. T_open checkpoints remain exactly as W11b.
+
+Precondition: deep_norm mean old-room forgetting ≥ 0.10 bits/symbol.
+Bars: keyed − deep_norm forgetting ≤ −0.05 on ≥6 of 8; T_open ≤ −0.05
+on ≥6 of 8. Night sleep, prequential bits and newborn exams are report-only.
+
+Launch from /root/pdp (the orchestrator launches; dispatcher loads .env itself):
 
     setsid .venv/bin/python -u kaggle/w12/dispatch.py > results/w12/dispatch.log 2>&1 < /dev/null &
 
-The dispatcher creates/versions the private ezzzzzx/pdp-code-w12 dataset, keeps
-account-wide active CPU kernels at or below five, persists submission state,
-checks local fetched outputs before any retry, follows each part's exact pickle
-dependency, and assembles the report after all 24 lives finish. It allows one
-retry per failed kernel. It refuses to mix code hashes across resumes.
+Private CPU kernels, internet disabled, code dataset ezzzzzx/pdp-code-w12.
+Dispatcher cap: five account-wide active kernels. Exact checkpoint chains,
+source hashes, persisted state, one retry, and W11 roundoff tolerance retained.
 
-Offline checks (no token is loaded and no network call is made):
+Offline checks (no credentials loaded or network used):
 
     .venv/bin/python kaggle/w12/dispatch.py --check-only
     .venv/bin/python kaggle/w12/dispatch.py --offline-test
-    .venv/bin/python kaggle/w12/check_baseline.py
-    .venv/bin/python kaggle/w12/check_adapters.py
-    .venv/bin/python kaggle/w12/check_initial_gate.py
-    .venv/bin/python kaggle/w12/check_resume.py
 
-Rebuild staging after a code change by rerunning the smoke:
+Short amendment smoke, timing and restaging:
 
-    .venv/bin/python kaggle/w12/smoke_finish.py
+    .venv/bin/python -u kaggle/w12/amend_cost.py
+    .venv/bin/python -u kaggle/w12/amend_visits.py
 
-Reassemble fetched results, preserving W11 prequential roundoff tolerance:
+This preserves pre-amendment-smoke.json and pre-amendment-source.py as the
+original hash-bound 512-decision evidence. AST checks confirm learning and
+controller code are identical. Fresh 8-decision runs check frozen equality
+and adapter locality; all 19 slots are reset; logging on/off and exact resume
+use 8-decision continuations from saved smoke state. Test-only migrated copies
+are named amend-*.pkl; original checkpoints retain their original hashes and
+are never used by scored kernels. Isolated endpoint checks verify the exact
+256-symbol prefix, finite forgetting, and no physical-state change. The additional seven-decision natural-visit check starts at decision 571
+and observes the real closure at 577 with logging on/off. Synthetic
+visits are never inserted into scored logs. The 2.65-hour smoke is not repeated.
 
-    .venv/bin/python kaggle/w12/dispatch.py --assemble-only
+Part bounds use fresh measured walls, a 1.5× margin and 30 seconds startup,
+with each part bounded at 60 minutes. Obsolete kernel folders are removed.
+The exact part counts and measurements are in results/w12/smoke.json.
 
-Show a pending table before all kernels finish:
+Pending report and final assembly:
 
     .venv/bin/python kaggle/w12/summarize.py --pending
+    .venv/bin/python kaggle/w12/dispatch.py --assemble-only
 
-The primary comparisons and registered counts appear first in RESULTS.md.
-results.json contains only checkpoint/room and visit summaries plus aggregate
-metrics and per-part wall times. Raw fetched kernel JSON and exact pickle
-checkpoints remain separate. No verdict is assigned by this worker.
-
-Adapter storage: 4 layers × 19 slots × 8 × (512 + 41) = 336,224
-trainable float32 values (1,344,896 bytes). Per-slot Adam has two moment arrays
-of the same total size. Reset bases retain 311,296 additional float32 values.
-The shared cortex and the two glance reservoirs keep their original sizes.
-These storage counts are descriptive; the registered scoring bars are unchanged.
-
-The canonical smoke runner creates or reuses four hash-bound seed-156 checkpoints
-at decision 512. `smoke_finish.py` continues the logging and exact-resume checks
-through decision 576 (or 640 if no completed old-room visit pair is available),
-with a split at decision 571, then measures part bounds and stages kernels:
-
-    .venv/bin/python kaggle/w12/smoke_finish.py
-
-The experiment source is unchanged between phases. The continuation runner and
-its hash, measured interval, and wall times are recorded in smoke.json. Completed 512 checkpoints are reused only when
-source hashes, arguments, and checkpoint SHA-256 match their receipts.
-
-A visit with no next return has null before-next fields. The executed short
-logging comparison leaves these records censored. It also invokes the pending
-before-next hook on isolated copies of the saved state, verifies finite bits and
-no physical-state change, and compares this hook after both resume paths. These
-synthetic hook calls are smoke probes only and are never added to real visit
-logs or used for the registered forgetting statistic. smoke.json reports the
-natural pair count and the isolated-copy check separately.
+results.json retains checkpoint/room and visit summaries, aggregates and
+per-part wall times; no per-glance arrays. Raw outputs remain separate.

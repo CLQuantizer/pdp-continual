@@ -9,7 +9,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / 'kaggle/w12'
-SEEDS = tuple(range(156,168))
+SEEDS = tuple(range(156,164))
 CORTICES = ('deep_norm','deep_norm_keyed')
 def add_filters(parser):
     parser.add_argument('--seeds', nargs='+', type=int, choices=SEEDS, default=SEEDS)
@@ -142,7 +142,7 @@ def validate(job, dest):
         assert key not in seen
         seen.add(key)
         assert r['age']==r['end_t']-r['born'] and r['age']>=512
-        assert r['start_t']<r['end_t']<=4096 and r['exam_symbols']==2048
+        assert r['start_t']<r['end_t']<=4096 and r['exam_symbols']==256
         assert math.isfinite(r['end_bits']) and len(r['exam_sha256'])==64
         if r['before_next_t'] is not None:
             assert r['end_t']<=r['before_next_t']<4096
@@ -224,14 +224,14 @@ def summarize(out,pending=False,seeds=SEEDS,cortices=CORTICES):
     deltas=[dict(seed=s,**{k:gap(s,k) for k in ('T_open','old_late_excess','mean_forgetting')}) for s in seeds]
     baseline=mean([get(s,'deep_norm','mean_forgetting') for s in seeds])
     baseline_n=sum(get(s,'deep_norm','mean_forgetting') is not None for s in seeds)
-    precondition=(baseline>=.10) if seeds==SEEDS and baseline_n==12 else None
-    bars=dict(precondition=dict(mean_forgetting=baseline,threshold=.10,comparison='>=',n=12,
+    precondition=(baseline>=.10) if seeds==SEEDS and baseline_n==8 else None
+    bars=dict(precondition=dict(mean_forgetting=baseline,threshold=.10,comparison='>=',n=8,
                                measured_seeds=sum(get(s,'deep_norm','mean_forgetting') is not None for s in seeds),
                                met=precondition),
-              forgetting=dict(threshold=-.05,required_count=8,n=12,
+              forgetting=dict(threshold=-.05,required_count=6,n=8,
                 count=sum(d['mean_forgetting'] is not None and d['mean_forgetting']<=-.05 for d in deltas),
                 observed_n=sum(d['mean_forgetting'] is not None for d in deltas)),
-              T_open=dict(threshold=-.05,required_count=8,n=12,
+              T_open=dict(threshold=-.05,required_count=6,n=8,
                 count=sum(d['T_open'] is not None and d['T_open']<=-.05 for d in deltas),
                 observed_n=sum(d['T_open'] is not None for d in deltas)),
               void=None if precondition is None else not precondition)
@@ -239,8 +239,8 @@ def summarize(out,pending=False,seeds=SEEDS,cortices=CORTICES):
         [d['seed'],cell(d['T_open']),cell(d['old_late_excess']),cell(d['mean_forgetting'])] for d in deltas])+['']
     lines+=table(['Quantity','Measured','Bar','Measured N'],[
         ['deep_norm mean old-room forgetting',cell(baseline),'≥ 0.10',bars['precondition']['measured_seeds']],
-        ['keyed − deep forgetting ≤ −0.05',bars['forgetting']['count'],'≥ 8 of 12',bars['forgetting']['observed_n']],
-        ['keyed − deep T_open ≤ −0.05',bars['T_open']['count'],'≥ 8 of 12',bars['T_open']['observed_n']],
+        ['keyed − deep forgetting ≤ −0.05',bars['forgetting']['count'],'≥ 6 of 8',bars['forgetting']['observed_n']],
+        ['keyed − deep T_open ≤ −0.05',bars['T_open']['count'],'≥ 6 of 8',bars['T_open']['observed_n']],
         ['Bars void',str(bars['void']),'precondition < 0.10',baseline_n]])+['']
     lines+=table(['Seed','Arm','Mean forgetting','Paired visits','Night sleep share','Prequential bits','Prequential bits/symbol','Newborn exam bits'],[
         [s,c,cell(get(s,c,'mean_forgetting')),get(s,c,'paired_visits'),cell(get(s,c,'night_sleep_share')),
@@ -251,11 +251,11 @@ def summarize(out,pending=False,seeds=SEEDS,cortices=CORTICES):
          cell(mean([get(s,c,'newborn_exam_bits') for s in seeds]))] for c in cortices])+['']
     lines += [f'Scored lives: {len(by)}/{len(seeds)*len(cortices)}. Missing measurements are NA.',
         'T_open: rooms within checkpoint, then all eight checkpoints. Old late excess: age ≥512 at decisions 3072/3584/4096; W11 oracle floors at each exact exam position.',
-        'Mean forgetting: equal weight per completed old-room visit pair, then equal weight per seed for the precondition. Both endpoints score the same 2048-symbol clean continuation, reset state, no learning. Noise/dark rooms have no T_open exam and are excluded.',
+        'Mean forgetting: equal weight per completed old-room visit pair, then equal weight per seed for the precondition. Both endpoints score the same first 256 symbols of the 2048-symbol clean continuation, reset state, no learning. Noise/dark rooms have no T_open exam and are excluded.',
         'Visit: consecutive awake stay decisions in the same slot and birth generation; sleep, travel, the end of the eight-stay plan, birth, or life end closes it. One end exam per eligible visit; one before-next exam for the preceding eligible visit. Unreturned/dead-room visits retain null next values.',
         'Other-room decisions count awake stays between the two endpoints; gap_decisions also includes travel and sleep. Newborn exams use the existing born-since-previous-checkpoint flag, with rooms then nonempty checkpoints averaged within each seed.',
         'Adapters: rank 8 on [Re(h), Im(h)], per-layer own loss, per-slot Adam at the shared learning rate and clip. Birth resets A to zero, B to its initial N(0,.02²) draw, and Adam state; the effective readout is exactly zero.',
-        'Night sleep and prequential bits are report-only. Scoring bars are unchanged; no verdict is assigned.','']
+        'Night sleep and prequential bits are report-only. Scoring bars follow the 4 Dec pre-run cost amendment; no verdict is assigned.','']
     lines+=table(['Seed','Arm','Part','Wall s'],[[k['seed'],k['cortex'],k['part'],cell(k['wall_s'])] for k in kernels])
     result=dict(seeds=seeds,cortices=cortices,L=4096,scored_lives=len(by),expected_lives=len(seeds)*len(cortices),
                 deltas=deltas,bars=bars,runs=list(by.values()),kernels=kernels)
