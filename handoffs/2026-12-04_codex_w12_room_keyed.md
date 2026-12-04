@@ -40,3 +40,12 @@ Report only: prequential bits, night sleep, newborn-room exams.
 ## Rules
 About 2 hours. Files you may create: `w12_room_keyed.py` (import from the files above; do not edit them), `kaggle/w12/**`, `results/w12/**`. No network. Never print secrets. Do not commit.
 Report the exact launch command.
+
+## Amendment (orchestrator, 4 Dec, before any scored run): cut the cost
+The staged plan is 948 parts (35–44 per life), over a week of Kaggle time, mostly from the 2,048-symbol exam at every visit. Changes:
+- The **forgetting exams use the first 256 symbols** of the room's exam (not 2,048), still on old rooms only, at most once per visit and once before the next visit. T_open checkpoints stay exactly as W11b.
+- **Seeds 156–163** (8 seeds), both arms on each.
+- Part bounds from measured walls with a **1.5× margin** (not 2×), still ≤ 60 minutes per part.
+- Bars rescaled now, before any scored life: precondition unchanged (forgetting ≥ 0.10 bits/symbol on old rooms in deep_norm); (1) keyed forgets ≥ 0.05 less on ≥ 6 of 8; (2) keyed − deep_norm
+  on T_open ≤ −0.05 on ≥ 6 of 8.
+Codex: re-stage with these changes (smoke checks 1–4 as before on short runs only; do not redo the 2.65-hour smoke), keep results.json small, and report the new part count and the exact launch command.
