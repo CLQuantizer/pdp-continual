@@ -3816,3 +3816,13 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 ### Dispatched
 - codex: **W12**. Measure forgetting between visits directly, and test a room-keyed low-rank readout adapter on every layer (rank 8, starts at zero, learns only in its room, reset
   when its room dies). Precondition: forgetting ≥ 0.10 bits/symbol on old rooms. Bars: keyed forgets ≥ 0.05 less on 8 of 12; T_open ≤ −0.05 on 8 of 12.
+
+## 5 Dec 2026
+
+### Status
+- **The disk filled** (50 GB at 96%) and the W12 dispatcher crashed while writing its state. `results/` held 12 GB, nearly all fetched mid-run checkpoints of chained Kaggle parts. The
+  orchestrator deleted 8.8 GB of them (H34j's checkpoint.pt files; the earlier parts' pickles of W11, W11b and W11c; every life's final part, all logs, json and RESULTS.md kept) and
+  stale `__pycache__` folders. Disk now 80% used. W12 was relaunched; it re-fetched the parts the crash had cut short and continues (23 of 248 parts complete at the crash).
+
+### Dispatched
+- codex: `tools/prune_results.py`, a dry-run-by-default pruner that keeps final parts, logs and summaries and skips running experiments.
