@@ -3826,3 +3826,19 @@ W10's world (open world, nights, the clockless sleep rule), and asks whether the
 
 ### Dispatched
 - codex: `tools/prune_results.py`, a dry-run-by-default pruner that keeps final parts, logs and summaries and skips running experiments.
+
+## 6 Dec 2026
+
+### Verdicts
+1. **W12, forgetting between visits and a room-keyed readout (codex code; dispatcher run by the orchestrator; seeds 156–163): precondition MET, bars 1–2 FAIL.**
+   - **Forgetting is real and large:** the deep cortex loses 0.266 bits/symbol on an old room between leaving it and coming back (precondition ≥ 0.10).
+   - The keyed readout forgets less on 7 of 8 seeds in sign, but only 4 of 8 by ≥ 0.05 (bar 6); T_open ≤ −0.05 on 3 of 8 (bar 6).
+   Mechanism: a readout adapter per room protects only the last layer of a room's knowledge; the shared recurrent features that every room trains are still overwritten.
+   **Settled:** interference between rooms is the bottleneck for knowing the world, about 0.27 bits/symbol per absence.
+2. Disk: W12's fetched checkpoints filled it again (90%); codex's new `tools/prune_results.py` removed 5.5 GB of non-final checkpoints (79% now).
+
+### Direction
+Brains answer interference with replay during sleep. Our sleep replays by what mattered, not by what is being forgotten. W13 weights replay by how long ago each room was left.
+
+### Dispatched
+- codex: **W13**, staleness-weighted replay, same budget. Bars: forgetting −0.05 on 6 of 8; T_open −0.05 on 6 of 8; prequential no worse than +0.02.
