@@ -1,0 +1,2914 @@
+[
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s164-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s164-p1.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s164-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p1",
+    "output": "replay_base-s164-p2.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s164-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p2",
+    "output": "replay_base-s164-p3.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s164-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p3",
+    "output": "replay_base-s164-p4.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s164-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p4",
+    "output": "replay_base-s164-p5.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s164-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p5",
+    "output": "replay_base-s164-p6.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s164-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p6",
+    "output": "replay_base-s164-p7.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s164-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p7",
+    "output": "replay_base-s164-p8.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s164-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p8",
+    "output": "replay_base-s164-p9.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s164-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p9",
+    "output": "replay_base-s164-p10.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s164-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p10",
+    "output": "replay_base-s164-p11.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s164-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p11",
+    "output": "replay_base-s164-p12.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s164-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p12",
+    "output": "replay_base-s164-p13.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s164-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s164-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s164-p13",
+    "output": "replay_base-s164-p14.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s164-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s164-p1.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s164-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p1",
+    "output": "replay_stale-s164-p2.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s164-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p2",
+    "output": "replay_stale-s164-p3.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s164-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p3",
+    "output": "replay_stale-s164-p4.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s164-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p4",
+    "output": "replay_stale-s164-p5.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s164-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p5",
+    "output": "replay_stale-s164-p6.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s164-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p6",
+    "output": "replay_stale-s164-p7.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s164-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p7",
+    "output": "replay_stale-s164-p8.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s164-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p8",
+    "output": "replay_stale-s164-p9.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s164-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p9",
+    "output": "replay_stale-s164-p10.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s164-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p10",
+    "output": "replay_stale-s164-p11.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s164-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p11",
+    "output": "replay_stale-s164-p12.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s164-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p12",
+    "output": "replay_stale-s164-p13.json"
+  },
+  {
+    "seed": 164,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s164-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s164-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s164-p13",
+    "output": "replay_stale-s164-p14.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s165-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s165-p1.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s165-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p1",
+    "output": "replay_base-s165-p2.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s165-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p2",
+    "output": "replay_base-s165-p3.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s165-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p3",
+    "output": "replay_base-s165-p4.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s165-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p4",
+    "output": "replay_base-s165-p5.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s165-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p5",
+    "output": "replay_base-s165-p6.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s165-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p6",
+    "output": "replay_base-s165-p7.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s165-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p7",
+    "output": "replay_base-s165-p8.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s165-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p8",
+    "output": "replay_base-s165-p9.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s165-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p9",
+    "output": "replay_base-s165-p10.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s165-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p10",
+    "output": "replay_base-s165-p11.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s165-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p11",
+    "output": "replay_base-s165-p12.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s165-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p12",
+    "output": "replay_base-s165-p13.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s165-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s165-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s165-p13",
+    "output": "replay_base-s165-p14.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s165-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s165-p1.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s165-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p1",
+    "output": "replay_stale-s165-p2.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s165-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p2",
+    "output": "replay_stale-s165-p3.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s165-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p3",
+    "output": "replay_stale-s165-p4.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s165-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p4",
+    "output": "replay_stale-s165-p5.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s165-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p5",
+    "output": "replay_stale-s165-p6.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s165-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p6",
+    "output": "replay_stale-s165-p7.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s165-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p7",
+    "output": "replay_stale-s165-p8.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s165-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p8",
+    "output": "replay_stale-s165-p9.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s165-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p9",
+    "output": "replay_stale-s165-p10.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s165-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p10",
+    "output": "replay_stale-s165-p11.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s165-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p11",
+    "output": "replay_stale-s165-p12.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s165-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p12",
+    "output": "replay_stale-s165-p13.json"
+  },
+  {
+    "seed": 165,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s165-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s165-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s165-p13",
+    "output": "replay_stale-s165-p14.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s166-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s166-p1.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s166-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p1",
+    "output": "replay_base-s166-p2.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s166-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p2",
+    "output": "replay_base-s166-p3.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s166-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p3",
+    "output": "replay_base-s166-p4.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s166-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p4",
+    "output": "replay_base-s166-p5.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s166-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p5",
+    "output": "replay_base-s166-p6.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s166-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p6",
+    "output": "replay_base-s166-p7.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s166-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p7",
+    "output": "replay_base-s166-p8.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s166-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p8",
+    "output": "replay_base-s166-p9.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s166-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p9",
+    "output": "replay_base-s166-p10.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s166-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p10",
+    "output": "replay_base-s166-p11.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s166-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p11",
+    "output": "replay_base-s166-p12.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s166-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p12",
+    "output": "replay_base-s166-p13.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s166-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s166-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s166-p13",
+    "output": "replay_base-s166-p14.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s166-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s166-p1.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s166-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p1",
+    "output": "replay_stale-s166-p2.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s166-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p2",
+    "output": "replay_stale-s166-p3.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s166-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p3",
+    "output": "replay_stale-s166-p4.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s166-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p4",
+    "output": "replay_stale-s166-p5.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s166-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p5",
+    "output": "replay_stale-s166-p6.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s166-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p6",
+    "output": "replay_stale-s166-p7.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s166-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p7",
+    "output": "replay_stale-s166-p8.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s166-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p8",
+    "output": "replay_stale-s166-p9.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s166-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p9",
+    "output": "replay_stale-s166-p10.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s166-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p10",
+    "output": "replay_stale-s166-p11.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s166-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p11",
+    "output": "replay_stale-s166-p12.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s166-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p12",
+    "output": "replay_stale-s166-p13.json"
+  },
+  {
+    "seed": 166,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s166-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s166-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s166-p13",
+    "output": "replay_stale-s166-p14.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s167-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s167-p1.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s167-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p1",
+    "output": "replay_base-s167-p2.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s167-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p2",
+    "output": "replay_base-s167-p3.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s167-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p3",
+    "output": "replay_base-s167-p4.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s167-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p4",
+    "output": "replay_base-s167-p5.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s167-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p5",
+    "output": "replay_base-s167-p6.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s167-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p6",
+    "output": "replay_base-s167-p7.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s167-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p7",
+    "output": "replay_base-s167-p8.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s167-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p8",
+    "output": "replay_base-s167-p9.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s167-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p9",
+    "output": "replay_base-s167-p10.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s167-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p10",
+    "output": "replay_base-s167-p11.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s167-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p11",
+    "output": "replay_base-s167-p12.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s167-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p12",
+    "output": "replay_base-s167-p13.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s167-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s167-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s167-p13",
+    "output": "replay_base-s167-p14.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s167-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s167-p1.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s167-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p1",
+    "output": "replay_stale-s167-p2.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s167-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p2",
+    "output": "replay_stale-s167-p3.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s167-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p3",
+    "output": "replay_stale-s167-p4.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s167-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p4",
+    "output": "replay_stale-s167-p5.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s167-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p5",
+    "output": "replay_stale-s167-p6.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s167-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p6",
+    "output": "replay_stale-s167-p7.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s167-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p7",
+    "output": "replay_stale-s167-p8.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s167-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p8",
+    "output": "replay_stale-s167-p9.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s167-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p9",
+    "output": "replay_stale-s167-p10.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s167-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p10",
+    "output": "replay_stale-s167-p11.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s167-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p11",
+    "output": "replay_stale-s167-p12.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s167-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p12",
+    "output": "replay_stale-s167-p13.json"
+  },
+  {
+    "seed": 167,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s167-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s167-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s167-p13",
+    "output": "replay_stale-s167-p14.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s168-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s168-p1.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s168-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p1",
+    "output": "replay_base-s168-p2.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s168-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p2",
+    "output": "replay_base-s168-p3.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s168-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p3",
+    "output": "replay_base-s168-p4.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s168-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p4",
+    "output": "replay_base-s168-p5.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s168-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p5",
+    "output": "replay_base-s168-p6.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s168-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p6",
+    "output": "replay_base-s168-p7.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s168-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p7",
+    "output": "replay_base-s168-p8.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s168-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p8",
+    "output": "replay_base-s168-p9.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s168-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p9",
+    "output": "replay_base-s168-p10.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s168-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p10",
+    "output": "replay_base-s168-p11.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s168-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p11",
+    "output": "replay_base-s168-p12.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s168-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p12",
+    "output": "replay_base-s168-p13.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s168-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s168-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s168-p13",
+    "output": "replay_base-s168-p14.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s168-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s168-p1.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s168-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p1",
+    "output": "replay_stale-s168-p2.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s168-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p2",
+    "output": "replay_stale-s168-p3.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s168-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p3",
+    "output": "replay_stale-s168-p4.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s168-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p4",
+    "output": "replay_stale-s168-p5.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s168-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p5",
+    "output": "replay_stale-s168-p6.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s168-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p6",
+    "output": "replay_stale-s168-p7.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s168-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p7",
+    "output": "replay_stale-s168-p8.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s168-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p8",
+    "output": "replay_stale-s168-p9.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s168-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p9",
+    "output": "replay_stale-s168-p10.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s168-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p10",
+    "output": "replay_stale-s168-p11.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s168-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p11",
+    "output": "replay_stale-s168-p12.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s168-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p12",
+    "output": "replay_stale-s168-p13.json"
+  },
+  {
+    "seed": 168,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s168-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s168-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s168-p13",
+    "output": "replay_stale-s168-p14.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s169-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s169-p1.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s169-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p1",
+    "output": "replay_base-s169-p2.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s169-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p2",
+    "output": "replay_base-s169-p3.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s169-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p3",
+    "output": "replay_base-s169-p4.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s169-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p4",
+    "output": "replay_base-s169-p5.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s169-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p5",
+    "output": "replay_base-s169-p6.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s169-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p6",
+    "output": "replay_base-s169-p7.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s169-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p7",
+    "output": "replay_base-s169-p8.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s169-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p8",
+    "output": "replay_base-s169-p9.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s169-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p9",
+    "output": "replay_base-s169-p10.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s169-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p10",
+    "output": "replay_base-s169-p11.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s169-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p11",
+    "output": "replay_base-s169-p12.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s169-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p12",
+    "output": "replay_base-s169-p13.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s169-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s169-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s169-p13",
+    "output": "replay_base-s169-p14.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s169-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s169-p1.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s169-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p1",
+    "output": "replay_stale-s169-p2.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s169-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p2",
+    "output": "replay_stale-s169-p3.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s169-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p3",
+    "output": "replay_stale-s169-p4.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s169-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p4",
+    "output": "replay_stale-s169-p5.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s169-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p5",
+    "output": "replay_stale-s169-p6.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s169-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p6",
+    "output": "replay_stale-s169-p7.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s169-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p7",
+    "output": "replay_stale-s169-p8.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s169-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p8",
+    "output": "replay_stale-s169-p9.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s169-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p9",
+    "output": "replay_stale-s169-p10.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s169-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p10",
+    "output": "replay_stale-s169-p11.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s169-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p11",
+    "output": "replay_stale-s169-p12.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s169-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p12",
+    "output": "replay_stale-s169-p13.json"
+  },
+  {
+    "seed": 169,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s169-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s169-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s169-p13",
+    "output": "replay_stale-s169-p14.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s170-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s170-p1.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s170-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p1",
+    "output": "replay_base-s170-p2.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s170-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p2",
+    "output": "replay_base-s170-p3.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s170-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p3",
+    "output": "replay_base-s170-p4.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s170-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p4",
+    "output": "replay_base-s170-p5.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s170-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p5",
+    "output": "replay_base-s170-p6.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s170-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p6",
+    "output": "replay_base-s170-p7.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s170-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p7",
+    "output": "replay_base-s170-p8.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s170-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p8",
+    "output": "replay_base-s170-p9.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s170-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p9",
+    "output": "replay_base-s170-p10.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s170-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p10",
+    "output": "replay_base-s170-p11.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s170-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p11",
+    "output": "replay_base-s170-p12.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s170-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p12",
+    "output": "replay_base-s170-p13.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s170-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s170-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s170-p13",
+    "output": "replay_base-s170-p14.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s170-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s170-p1.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s170-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p1",
+    "output": "replay_stale-s170-p2.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s170-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p2",
+    "output": "replay_stale-s170-p3.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s170-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p3",
+    "output": "replay_stale-s170-p4.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s170-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p4",
+    "output": "replay_stale-s170-p5.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s170-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p5",
+    "output": "replay_stale-s170-p6.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s170-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p6",
+    "output": "replay_stale-s170-p7.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s170-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p7",
+    "output": "replay_stale-s170-p8.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s170-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p8",
+    "output": "replay_stale-s170-p9.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s170-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p9",
+    "output": "replay_stale-s170-p10.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s170-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p10",
+    "output": "replay_stale-s170-p11.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s170-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p11",
+    "output": "replay_stale-s170-p12.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s170-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p12",
+    "output": "replay_stale-s170-p13.json"
+  },
+  {
+    "seed": 170,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s170-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s170-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s170-p13",
+    "output": "replay_stale-s170-p14.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-base-s171-p1",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_base-s171-p1.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-base-s171-p2",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p1",
+    "output": "replay_base-s171-p2.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-base-s171-p3",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p2",
+    "output": "replay_base-s171-p3.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-base-s171-p4",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p3",
+    "output": "replay_base-s171-p4.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-base-s171-p5",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p4",
+    "output": "replay_base-s171-p5.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-base-s171-p6",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p5",
+    "output": "replay_base-s171-p6.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-base-s171-p7",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p6",
+    "output": "replay_base-s171-p7.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-base-s171-p8",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p7",
+    "output": "replay_base-s171-p8.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-base-s171-p9",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p8",
+    "output": "replay_base-s171-p9.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-base-s171-p10",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p9",
+    "output": "replay_base-s171-p10.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-base-s171-p11",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p10",
+    "output": "replay_base-s171-p11.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-base-s171-p12",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p11",
+    "output": "replay_base-s171-p12.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-base-s171-p13",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p12",
+    "output": "replay_base-s171-p13.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_base",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-base-s171-p14",
+    "kernel_id": "ezzzzzx/w13-replay-base-s171-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-base-s171-p13",
+    "output": "replay_base-s171-p14.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 1,
+    "parts": 14,
+    "folder": "replay-stale-s171-p1",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p1",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": null,
+    "output": "replay_stale-s171-p1.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 2,
+    "parts": 14,
+    "folder": "replay-stale-s171-p2",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p2",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p1",
+    "output": "replay_stale-s171-p2.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 3,
+    "parts": 14,
+    "folder": "replay-stale-s171-p3",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p3",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p2",
+    "output": "replay_stale-s171-p3.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 4,
+    "parts": 14,
+    "folder": "replay-stale-s171-p4",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p4",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p3",
+    "output": "replay_stale-s171-p4.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 5,
+    "parts": 14,
+    "folder": "replay-stale-s171-p5",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p5",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p4",
+    "output": "replay_stale-s171-p5.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 6,
+    "parts": 14,
+    "folder": "replay-stale-s171-p6",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p6",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p5",
+    "output": "replay_stale-s171-p6.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 7,
+    "parts": 14,
+    "folder": "replay-stale-s171-p7",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p7",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p6",
+    "output": "replay_stale-s171-p7.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 8,
+    "parts": 14,
+    "folder": "replay-stale-s171-p8",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p8",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p7",
+    "output": "replay_stale-s171-p8.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 9,
+    "parts": 14,
+    "folder": "replay-stale-s171-p9",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p9",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p8",
+    "output": "replay_stale-s171-p9.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 10,
+    "parts": 14,
+    "folder": "replay-stale-s171-p10",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p10",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p9",
+    "output": "replay_stale-s171-p10.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 11,
+    "parts": 14,
+    "folder": "replay-stale-s171-p11",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p11",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p10",
+    "output": "replay_stale-s171-p11.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 12,
+    "parts": 14,
+    "folder": "replay-stale-s171-p12",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p12",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p11",
+    "output": "replay_stale-s171-p12.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 13,
+    "parts": 14,
+    "folder": "replay-stale-s171-p13",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p13",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p12",
+    "output": "replay_stale-s171-p13.json"
+  },
+  {
+    "seed": 171,
+    "cortex": "replay_stale",
+    "part": 14,
+    "parts": 14,
+    "folder": "replay-stale-s171-p14",
+    "kernel_id": "ezzzzzx/w13-replay-stale-s171-p14",
+    "arms": [
+      "pressure_retina"
+    ],
+    "depends_on": "ezzzzzx/w13-replay-stale-s171-p13",
+    "output": "replay_stale-s171-p14.json"
+  }
+]
