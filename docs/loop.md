@@ -3842,3 +3842,16 @@ Brains answer interference with replay during sleep. Our sleep replays by what m
 
 ### Dispatched
 - codex: **W13**, staleness-weighted replay, same budget. Bars: forgetting −0.05 on 6 of 8; T_open −0.05 on 6 of 8; prequential no worse than +0.02.
+
+## 7 Dec 2026
+
+### Verdicts
+1. **W13, sleep replay weighted by how long ago each room was left (codex code; dispatcher run by the orchestrator; seeds 164–171): precondition MET, bars 1–2 FAIL, bar 3 PASS.**
+   Forgetting in the base arm 0.274 bits/symbol (W12: 0.266, so it replicates). Stale − base: forgetting ≤ −0.05 on 2 of 8 (bar 6), T_open ≤ −0.05 on 2 of 8 (bar 6), prequential −0.053 (bar ≤ +0.02).
+   Mechanism: the replay budget is one glance per sleep decision, against one fresh glance learned at every waking decision. Choosing better which room gets that one glance
+   cannot undo a loss of 0.27 bits.
+2. Disk: 4.4 GB of W13 checkpoints pruned (81%).
+
+### Dispatched
+- codex: **W13b**, the same stale-weighted replay at four glances per sleep decision. Same bars. Kill rule: if forgetting still does not fall, the fix belongs in how the shared features
+  learn, not in sleep.
