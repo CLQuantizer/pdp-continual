@@ -3855,3 +3855,22 @@ Brains answer interference with replay during sleep. Our sleep replays by what m
 ### Dispatched
 - codex: **W13b**, the same stale-weighted replay at four glances per sleep decision. Same bars. Kill rule: if forgetting still does not fall, the fix belongs in how the shared features
   learn, not in sleep.
+
+## 8 Dec 2026
+
+### Verdicts
+1. **W13b, four times the stale-weighted replay (codex code; dispatcher run by the orchestrator; seeds 172–177): precondition MET, bars 1–3 FAIL.** Base forgetting 0.302 bits/symbol.
+   Stale4 − base: forgetting lower on 6 of 6 in sign (mean about −0.07) but ≤ −0.05 on only 4 of 6 (bar 5); T_open ≤ −0.05 on 3 of 6 (bar 5); prequential +0.058 (bar ≤ +0.02).
+   More replay protects old rooms a little and costs the life more than it gives. **Kill rule applied:** replay of stored glances does not stop forgetting in this cortex; the fix belongs in
+   how the shared features learn.
+
+### Paths closed
+- Fixing forgetting through sleep alone: which glances are replayed (W13) and how many (W13b).
+
+### Direction
+Forgetting is stable across three experiments (0.27–0.30 bits/symbol per absence). Next: synapses that become harder to change the more they have learned (metaplasticity; Benna &
+Fusi 2016, Zenke et al. 2017), a purely local rule.
+
+### Dispatched
+- codex: **W14**, synaptic-intelligence-style metaplasticity (each parameter's step scaled by 1/(1 + Ω/Ω̄)). Bars: forgetting −0.05 on 6 of 8; T_open −0.05 on 6 of 8; prequential ≤ +0.02.
+- Papers to register: benna2016 (Computational principles of synaptic memory consolidation, Nature Neuroscience 19), zenke2017 (Continual learning through synaptic intelligence, ICML).
