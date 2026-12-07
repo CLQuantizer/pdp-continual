@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177
+  ],
+  "required_count": 5,
+  "parts": {
+    "replay_base": 15,
+    "replay_stale4": 28
+  },
+  "total_parts": 258,
+  "amendment": "orchestrator 7 Dec profile first; six seeds only if eight exceed 300"
+}

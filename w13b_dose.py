@@ -1,7 +1,8 @@
 """W13b: replay dose; compression principles 2 and 4. W13 life unchanged.
 
 Each sleep decision draws with replacement from the fixed W13 distribution.
-Each draw uses W13's zero-state learning and full exam-store rescore in order.
+Each draw uses W13's zero-state learning in order. Only the final exam-store
+rescore is retained: intermediate scores have no readers between replay updates.
 """
 import os
 import sys
@@ -65,8 +66,13 @@ class ReplayLife(w13.ReplayLife):
             return glance
         with patch.object(self.replay,'draw',draw):
             learned = False
-            for _ in range(self.replay_dose):
-                learned = BASE_SLEEP(self) or learned
+            # Intermediate rescoring writes only bit_by_id/cached_sum/score_s.
+            # No draw, learning step or controller reads these until we return.
+            # Keep the final rescore with precisely the inherited batch/order.
+            with patch.object(self,'_rescore',lambda: None):
+                for _ in range(self.replay_dose-1):
+                    learned = BASE_SLEEP(self) or learned
+            learned = BASE_SLEEP(self) or learned
         b = self.replay_budget
         b['sleep_decisions'] += 1
         b['nonempty'] += int(bool(pool))
@@ -130,7 +136,9 @@ def kernel_main(seed,cortex,part,parts,kernel_id,out='/kaggle/working'):
 
 def stage(payload):
     assert payload['ok'] and payload['source_hashes'] == source_hashes()
-    count = 8 * sum(payload['estimate']['parts'].values())
+    seeds = tuple(payload['estimate']['seeds'])
+    assert seeds in (SEEDS,SEEDS[:6])
+    count = len(seeds) * sum(payload['estimate']['parts'].values())
     if count > 300:
         raise RuntimeError(f'{count} parts exceeds 300; stopping before staging')
     base = ROOT / 'kaggle/w13b'
@@ -142,7 +150,10 @@ def stage(payload):
     dump(base / 'code-sha256.json', source_hashes())
     old_manifest = json.loads((base/'manifest.json').read_text()) if (base/'manifest.json').exists() else []
     manifest = []
-    for seed in SEEDS:
+    dump(base / 'plan.json',dict(seeds=seeds,required_count=6 if len(seeds)==8 else 5,
+        parts=payload['estimate']['parts'],total_parts=count,
+        amendment='orchestrator 7 Dec profile first; six seeds only if eight exceed 300'))
+    for seed in seeds:
         for cortex in CORTICES:
             parts = payload['estimate']['parts'][cortex]
             previous = None
@@ -185,7 +196,7 @@ if __name__ == '__main__':
     print(f'STAGED {len(manifest)} private CPU kernels', flush=True)
 
 def timing():
-    """W13 bound, pricing every sequential replay and its full-store rescore."""
+    """W13 bound, pricing sequential learning and one final full-store rescore."""
     prior.m10._threads()
     with patch.object(prior.w,'GeoMixer',prior.norm.NormalizedMixer):obj=prior.BASE_DEEP()
     tok=np.arange(64)%len(prior.m7.ALPHA)
@@ -201,7 +212,7 @@ def timing():
     result = dict(parts={}, segment_wall_s={}, timing={}, limit_s=3600, margin=1.5, startup_s=30)
     for arm,dose in [('replay_base',1),('replay_stale4',4)]:
         per = max(times['learn_s'] + 3*times['room_s'] + times['one_s'],
-                  dose*(times['learn_s']+times['full_store_s'])) + times['full_store_s']/128
+                  dose*times['learn_s']+times['full_store_s']) + times['full_store_s']/128
         for parts in range(1,4097):
             size = math.ceil(4096/parts)
             cp = min(8,math.ceil(size/512)+1)
@@ -212,7 +223,10 @@ def timing():
         result['parts'][arm] = parts
         result['segment_wall_s'][arm] = bound
         result['timing'][arm] = dict(times,per_decision_s=per,part_extra_exam_bound=probes,dose=dose)
-    result['total_parts'] = len(SEEDS)*sum(result['parts'].values())
+    result['eight_seed_total_parts'] = len(SEEDS)*sum(result['parts'].values())
+    result['seeds'] = list(SEEDS if result['eight_seed_total_parts']<=300 else SEEDS[:6])
+    result['required_count'] = 6 if len(result['seeds'])==8 else 5
+    result['total_parts'] = len(result['seeds'])*sum(result['parts'].values())
     return result
 
 
@@ -236,6 +250,8 @@ def smoke():
     import importlib.util
     out=ROOT/'results/w13b';out.mkdir(parents=True,exist_ok=True)
     estimate=timing()
+    dump(out/'timing.json',estimate)
+    print('TIMING '+json.dumps(estimate),flush=True)
     payload=dict(ok=False,source_hashes=source_hashes(),estimate=estimate,checks=[])
     if estimate['total_parts']>300:
         payload['stopped']='total parts exceeds 300; not staged; life smoke not run'
@@ -243,11 +259,26 @@ def smoke():
         raise RuntimeError(f"{estimate['total_parts']} parts exceeds 300; stopping before staging")
     spec=importlib.util.spec_from_file_location('check_w13b',ROOT/'kaggle/w13/check_state.py')
     check=importlib.util.module_from_spec(spec);spec.loader.exec_module(check)
+    sys.path.insert(0,str(ROOT/'kaggle/w13b'))
+    import profile_audit as audit
     with ProcessPoolExecutor(max_workers=2,mp_context=get_context('spawn')) as pool:
-        jobs=[pool.submit(smoke_job,*a) for a in [
-            ('dose1','replay_stale4',1),('reference','w13_replay_stale',1),
-            ('base','replay_base',1),('base-reference','w13_replay_base',1),
-            ('stale4','replay_stale4',4)]]
+        jobs=[pool.submit(audit.prefix_job,*a) for a in [
+            ('base-reference','replay_base',1,256,False,True),
+            ('base','replay_base',1,256),
+            ('original-stale4','replay_stale4',4,256,True),
+            ('stale4','replay_stale4',4,256)]]
+        for job in jobs:job.result()
+    payload['checks'].append(audit.compare_prefix('base','base-reference',True))
+    payload['checks'].append(audit.compare_prefix('stale4','original-stale4'))
+    dump(out/'optimization-exact.json',payload['checks'])
+    print('EXACT first 256 decisions: bits, choices, replays and full state',flush=True)
+    with ProcessPoolExecutor(max_workers=2,mp_context=get_context('spawn')) as pool:
+        jobs=[pool.submit(audit.prefix_job,*a) for a in [
+            ('base-reference','replay_base',1,512,False,True),
+            ('base','replay_base',1,512),
+            ('stale4','replay_stale4',4,512),
+            ('reference','replay_stale',1,512,False,True),
+            ('dose1','replay_stale4',1,512)]]
         for job in jobs:job.result()
     for label,ref in [('dose1','reference'),('base','base-reference')]:
         a,b=[load_checkpoint(out/f'smoke-{n}.pkl') for n in (label,ref)]
@@ -270,6 +301,8 @@ def smoke():
         check.compare(a['state'],b['state']);assert torch.equal(a['torch_rng'],b['torch_rng'])
         payload['checks'].append(check.probe_hook(a['state']['life'],b['state']['life'],544))
         payload['checks'].append(dict(check='exact_resume',arm=arm,start=512,split=531,end=544))
+    payload['first_three_sleeps']={label:load_checkpoint(out/f'smoke-{label}.pkl')['state']['life'].replay_audit for label in ('base','stale4')}
+    payload['audit_sha256']=hashlib.sha256((ROOT/'kaggle/w13b/profile_audit.py').read_bytes()).hexdigest()
     payload['ok']=True
     dump(out/'smoke.json',payload)
     return payload
