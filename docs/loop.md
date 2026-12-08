@@ -3874,3 +3874,19 @@ Fusi 2016, Zenke et al. 2017), a purely local rule.
 ### Dispatched
 - codex: **W14**, synaptic-intelligence-style metaplasticity (each parameter's step scaled by 1/(1 + Ω/Ω̄)). Bars: forgetting −0.05 on 6 of 8; T_open −0.05 on 6 of 8; prequential ≤ +0.02.
 - Papers to register: benna2016 (Computational principles of synaptic memory consolidation, Nature Neuroscience 19), zenke2017 (Continual learning through synaptic intelligence, ICML).
+
+## 9 Dec 2026
+
+### Verdicts
+1. **W14, local metaplasticity (synaptic-intelligence step scaling on every parameter; codex code; dispatcher run by the orchestrator; seeds 180–185): bars 1–2 PASS, bar 3 FAIL.**
+   - Forgetting between visits: base 0.257 bits/symbol; si − base −0.09 to −0.21, **6 of 6** at ≤ −0.05.
+   - T_open: −0.097 on the mean, **5 of 6** at ≤ −0.05. Newborn-room exams also better (5 of 6 in sign).
+   - Living: prequential +0.136 bits/symbol (bar ≤ +0.02).
+   The first intervention that reduces forgetting and makes the machine know its world better. The price is plasticity for the room in front of it: synapses that carried learning
+   resist the next room's learning too. Stability against plasticity, the classic trade.
+
+### Direction
+Split the roles: consolidate the shared features (where W12 located the forgetting) and keep the readouts and mixer fully plastic.
+
+### Dispatched
+- codex: **W14b**, metaplasticity on feature parameters only. Bars: forgetting −0.05 on 5 of 6; T_open −0.05 on 5 of 6; prequential ≤ +0.02.
