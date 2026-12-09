@@ -1,0 +1,19 @@
+{
+  "id": "ezzzzzx/w14b-si-features-s189-p13",
+  "title": "w14b-si-features-s189-p13",
+  "code_file": "kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "ezzzzzx/pdp-code-w14b"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ezzzzzx/w14b-si-features-s189-p12"
+  ],
+  "model_sources": []
+}

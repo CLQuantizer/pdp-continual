@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "meta_base": 22,
+    "si_features": 17
+  },
+  "segment_wall_s": {
+    "meta_base": 3473.346695732449,
+    "si_features": 3557.7408252492387
+  },
+  "timing": {
+    "meta_base": {
+      "learn_s": 2.3861127737909555,
+      "one_s": 0.36771137174218893,
+      "room_s": 0.7627585623413324,
+      "full_store_s": 8.844593228772283,
+      "checkpoint_s": 20.82800940424204,
+      "visit_exam_s": 1.2804093146696687,
+      "per_decision_s": 11.299804387163022,
+      "part_extra_exam_bound": 110
+    },
+    "si_features": {
+      "learn_s": 2.5193460369482636,
+      "one_s": 0.37782342452555895,
+      "room_s": 0.8863423084840178,
+      "full_store_s": 6.126815875992179,
+      "checkpoint_s": 21.176745276898146,
+      "visit_exam_s": 1.5522685488685966,
+      "per_decision_s": 8.694027661971631,
+      "part_extra_exam_bound": 138
+    }
+  },
+  "limit_s": 3600,
+  "margin": 1.5,
+  "startup_s": 30,
+  "seeds": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+  ],
+  "total_parts": 234,
+  "required_count": 5
+}
