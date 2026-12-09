@@ -3890,3 +3890,18 @@ Split the roles: consolidate the shared features (where W12 located the forgetti
 
 ### Dispatched
 - codex: **W14b**, metaplasticity on feature parameters only. Bars: forgetting −0.05 on 5 of 6; T_open −0.05 on 5 of 6; prequential ≤ +0.02.
+
+## 10 Dec 2026
+
+### Verdicts
+1. **W14b, metaplasticity on feature parameters only (codex code; dispatcher run by the orchestrator; seeds 186–191): bars 1–2 FAIL, bar 3 PASS.** Base forgetting 0.249. Forgetting ≤ −0.05 on 4 of 6
+   (bar 5); T_open ≤ −0.05 on **0 of 6**; prequential +0.011 (bar ≤ +0.02). Protecting only the features keeps the life plastic and gives up the exam gain: W14's better knowledge of the world
+   needed the readouts protected too. Forgetting sits in both the features and the readouts.
+
+### Direction
+Two systems: a slow cortex consolidated by metaplasticity on every shared weight (W14), and fast room-keyed adapters (W12) that learn the present room without overwriting any other.
+This is the complementary-learning-systems answer, built from two local pieces already tested.
+
+### Dispatch (held)
+- codex is at 73% of its weekly plan; one staging job would cross the 75% line. **W15** (slow_fast) is written (`handoffs/2026-12-11_codex_w15_slow_fast.md`) and goes to codex after its
+  weekly reset (11 Dec, 06:40 UTC+8). Bars: forgetting −0.05 on 5 of 6; T_open −0.05 on 5 of 6; prequential ≤ +0.02.
