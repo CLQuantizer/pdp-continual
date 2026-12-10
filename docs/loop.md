@@ -3905,3 +3905,12 @@ This is the complementary-learning-systems answer, built from two local pieces a
 ### Dispatch (held)
 - codex is at 73% of its weekly plan; one staging job would cross the 75% line. **W15** (slow_fast) is written (`handoffs/2026-12-11_codex_w15_slow_fast.md`) and goes to codex after its
   weekly reset (11 Dec, 06:40 UTC+8). Bars: forgetting −0.05 on 5 of 6; T_open −0.05 on 5 of 6; prequential ≤ +0.02.
+
+## 11 Dec 2026
+
+### Status
+No new results. Codex's weekly plan reset (1%).
+
+### Dispatched
+- codex: **W15**, slow cortex (metaplasticity on every shared weight) plus fast room-keyed adapters (`handoffs/2026-12-11_codex_w15_slow_fast.md`, written 10 Dec). Bars: forgetting −0.05 on
+  5 of 6; T_open −0.05 on 5 of 6; prequential ≤ +0.02.
